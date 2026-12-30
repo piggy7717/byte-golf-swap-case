@@ -1,1 +1,0 @@
-const fs=require('fs');let s='';try{s=fs.readFileSync(process.argv[2]||0,'utf8')}catch{}let o=s.replace(/[A-Za-z]/g,c=>c<='Z'?c.toLowerCase():c.toUpperCase());o=o.replace(/\n*$/,'\n');process.stdout.write(o)
